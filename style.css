@@ -20,3 +20,77 @@ button:hover {
 button:active {
     transform: scale(0.90);
 }
+
+
+/*ayuda de w2 y AI para realizar este menu estetico --> */
+
+nav {
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: gold;
+    transform: scale(1.2);
+}
+/*ayuda de w2 y AI para realizar este menu estetico --> */
+
+.bienvenida {
+    text-align: center;
+    background-color: #0B111B;
+    padding: 40px 20px;
+    color: white;
+}
+
+.bienvenida h1 {
+    font-family: Impact, sans-serif;
+    font-size: 45px;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.bienvenida p {
+    color: #BFC4CE;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+
+.boton-rojo {
+    background-color: #D71920;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.boton-blanco {
+    border: 1px solid white;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.boton-rojo:hover,
+.boton-blanco:hover {
+    transform: scale(1.1);
+    background-color: #A51018;
+}
