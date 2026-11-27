@@ -1,0 +1,22 @@
+.formulario {
+    background-color: white;
+    width: 50%;
+    min-height: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    text-align: left;
+    box-sizing: border-box;
+    color: black;
+}
+
+button {
+    transition: transform 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.10);
+}
+
+button:active {
+    transform: scale(0.90);
+}

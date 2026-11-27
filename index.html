@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title> Pagina web home</title>
+	
+	<link rel="stylesheet" href="style.css">
+	
+	<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #0B111B;
+        font-family: Arial, sans-serif;
+    }
+</style>
+
+</head>
+
+<body>
+<header style="width: 100%;
+               height: 250px;
+               background-color: black;
+               overflow: hidden;">
+
+    <img src="header.png"   alt="Caribean Top Team" style="width: 100%;
+                height: 100%;
+                object-fit: contain;
+                object-position: center;
+                display: block;">
+</header>
+
+
+
+
+
+<form class="formulario" method="post" action="?"  onsubmit="document.getElementById('successSound').play();
+    setTimeout(() => {
+        alert('Application submitted successfully!');
+        this.reset();
+    }, 500);
+    return false;">
+
+<table>
+<tr>
+<th><img src="silueta.png"   alt="Caribean Top Team" width="100" height="100"></th>
+<th style="font-size:45px">Fighter Application</th>
+
+</tr>
+</table>
+<table style="border-spacing: 60px 5px;">
+
+
+<tr>
+
+<th>Full Name</th>
+
+<th>Email</th>
+
+
+</tr>
+
+
+<tr>
+<th>
+ <input type="text" Name="nombres" required oninvalid="document.getElementById('errorSound').play();"></th>
+ <th>
+ <input type="email" Name="email" required  oninvalid="document.getElementById('errorSound').play();"></th>
+
+</tr>
+
+<tr>
+<th> Age</th>
+<th> Weight Class</th>
+
+</tr>
+
+
+
+<tr>
+<th>
+ <input type="number" Name="numero" required oninvalid="document.getElementById('errorSound').play();"></th>
+ <th>
+ <fieldset>
+        
+<select name="weight class" required oninvalid="document.getElementById('errorSound').play();">
+<option value="1"> Strawweight</option>
+<option value="2"> Flyweight</option>
+<option value="3"> Bantamweight</option>
+<option value="4"> Featherweight</option>
+<option value="5"> Lightweight</option>
+<option value="6"> Welterweight</option>
+<option value="7"> Middleweight</option>
+<option value="8"> Light Heavyweight</option>
+<option value="9"> Heavyweight</option>
+
+
+</select>
+
+</fieldset>
+</th>
+
+</tr>
+
+</tr>
+
+<tr>
+<th> MMA Record(wins-losses-draw)</th>
+<th> Years of MMA Experience</th>
+
+</tr>
+
+<tr>
+<th> <input type="text" name="record" placeholder="0-0-0"
+       maxlength="5" pattern="[0-9]+-[0-9]+-[0-9]+" required oninvalid="document.getElementById('errorSound').play();"></th>
+<th> <input type="number" Name="numero" required oninvalid="document.getElementById('errorSound').play();"></th>
+
+</tr>
+
+
+
+<tr>
+<th> Additional Information</th>
+
+</tr>
+<tr>
+<th> <textarea name="Aditional data" rows="5" cols="40"></textarea></th>
+
+</tr>
+
+</table>
+
+
+<br>
+<br>
+
+
+
+
+
+<center>
+
+    <button type="reset" style="background: none; border: none; cursor: pointer;">
+        <img src="borrar.png" width="150" alt="Borrar formulario">
+    </button>
+
+    <button type="submit" style="background: none; border: none; cursor: pointer;">
+        <img src="enviar.png" width="150" alt="Enviar formulario">
+    </button>
+
+</center>
+
+</form>
+<audio id="successSound" src="success.mp3" preload="auto"></audio>
+<audio id="errorSound" src="error.mp3" preload="auto"></audio>
+</body>
+</html> 
+	
