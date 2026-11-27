@@ -94,3 +94,7 @@ nav a:hover {
     transform: scale(1.1);
     background-color: #A51018;
 }
+/*codigo para que el menu se mueve de manera smooth ayudado por AI*/
+html {
+    scroll-behavior: smooth;
+}
