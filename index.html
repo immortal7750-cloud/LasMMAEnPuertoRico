@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
-    <title> Pagina web formulario</title>
+    <title> Pagina web home</title>
 	
 	<link rel="stylesheet" href="style.css">
 	
@@ -27,8 +27,7 @@
                 object-fit: contain;
                 object-position: center;
                 display: block;">
-</header>
-
+</header><!-- se utilizo w3 school y Ai para realizar un buen css y una buena seleccion de colores-->
 
 
 
@@ -39,137 +38,218 @@
             padding: 15px;">
 
 
-    <a href="home.html" style="color: white; margin: 15px;">Home</a>
+    <a href="index.html" style="color: white; margin: 15px;">Home</a>
 	
-	
-    <a href="index.html" style="color: white; margin: 15px;">Fighther Application</a>
+     <a href="#about"  style="color: white; margin: 15px;">About Us</a>
+	 
+	 <a href="#disciplines" style="color: white; margin: 15px;">Diciplines</a>
+    <a href="fighter.html" style="color: white; margin: 15px;">Fighther Application</a>
+
+
 
 
     <a href="#contact" style="color: white; margin: 15px;">Contact</a>
 
+</nav><!-- se utilizo w3 school y Ai para realizar un buen css y una buena seleccion de colores-->
 
 
+ <img src="jaula.jpg"   alt="imagen de jaula de mma";  
+style="width: 100%;
+            height: auto;
+            display: block;">
 
+<hr>
+<div class="bienvenida">
 
-<form class="formulario" method="post" action="?"  onsubmit="document.getElementById('successSound').play();
-    setTimeout(() => {
-        alert('Application submitted successfully!');
-        this.reset();
-    }, 500);
-    return false;">
+    <h1>TRAIN. FIGHT. DOMINATE.</h1>
 
-<table>
-<tr>
-<th><img src="silueta.png"   alt="Caribean Top Team" width="100" height="100"></th>
-<th style="font-size:45px">Fighter Application</th>
+    <p>Building the next generation of fighters in Puerto Rico.</p>
 
-</tr>
-</table>
-<table style="border-spacing: 60px 5px;">
+    <a href="fighter.html" class="boton-rojo">JOIN THE TEAM</a>
 
-
-<tr>
-
-<th>Full Name</th>
-
-<th>Email</th>
-
-
-</tr>
-
-
-<tr>
-<th>
- <input type="text" Name="nombres" required oninvalid="document.getElementById('errorSound').play();"></th>
- <th>
- <input type="email" Name="email" required  oninvalid="document.getElementById('errorSound').play();"></th>
-
-</tr>
-
-<tr>
-<th> Age</th>
-<th> Weight Class</th>
-
-</tr>
-
-
-
-<tr>
-<th>
- <input type="number" Name="numero" required oninvalid="document.getElementById('errorSound').play();"></th>
- <th>
- <fieldset>
+    <a href="#disciplines" class="boton-blanco">VIEW CLASSES</a>
+	
+	<hr>
+	
+	
+	<h2  id="about" style="color: white; font-size: 40px; font-family: Impact;
+           text-align: center">    ABOUT US
+		   
+</h2>
+	<table> 
+	
+	<tr>
+	
+	<td width="45%" rowspan="2">  <img src="somos.png" alt="Caribean Top Team" width="100%">
         
-<select name="weight class" required oninvalid="document.getElementById('errorSound').play();">
-<option value="1"> Strawweight</option>
-<option value="2"> Flyweight</option>
-<option value="3"> Bantamweight</option>
-<option value="4"> Featherweight</option>
-<option value="5"> Lightweight</option>
-<option value="6"> Welterweight</option>
-<option value="7"> Middleweight</option>
-<option value="8"> Light Heavyweight</option>
-<option value="9"> Heavyweight</option>
+		
+		
+</td>
+	<th>
+	
+	<h3 style="color: #D71920;
+           font-size: 25px;
+           font-family: Arial;">
+    More Than a Team, We Are a Family.
+</h3> 
 
-
-</select>
-
-</fieldset>
 </th>
 
-</tr>
-
-</tr>
-
 <tr>
-<th> MMA Record(wins-losses-draw)</th>
-<th> Years of MMA Experience</th>
-
+<td><p style="color: #BFC4CE; font-size: 17px; font-family: Arial;  text-align: center;  line-height: 1.8;">
+               At Caribean Top Team, we are more than just a team —
+                we are a family united by our passion for mixed
+                martial arts. Our mission is to teach discipline,
+                respect, strength, and perseverance while helping
+                individuals overcome insecurities and build
+                self-confidence. We believe that MMA is not about
+                violence, but about personal growth, self-control,
+                and healthy competition. Together, we are building
+                stronger individuals, better athletes, and a united
+                martial arts community in Puerto Rico.
+</p> <td>
 </tr>
+	
+	
+	
+	</tr>
+	
+	
+	</table>
+	
+	<hr>
+	
+<h2 id="disciplines" style="color: white; font-size: 40px; font-family: Impact;  text-align: center;"> <!-- se utilizo w3 school y Ai para realizar un buen css y una buena seleccion de colores-->
+    OUR DISCIPLINES
+</h2>
+<p style="color: #BFC4CE; font-size: 18px; text-align: center;"> Eight disciplines. One team. Unlimited potential.
+</p>
 
-<tr>
-<th> <input type="text" name="record" placeholder="0-0-0"
-       maxlength="5" pattern="[0-9]+-[0-9]+-[0-9]+" required oninvalid="document.getElementById('errorSound').play();"></th>
-<th> <input type="number" Name="numero" required oninvalid="document.getElementById('errorSound').play();"></th>
+<table width="90%" align="center"  
+       cellspacing="15" cellpadding="15"
+       style="color: #D71920; font-size: 22px;"> <!-- se utilizo w3 school y Ai para realizar un buen css y una buena seleccion de colores-->
+	    <tr>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="boxeo.jpg" alt="imagen de boxeo" width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>BOXING</h3>
+			<p>Develop speed, precision, footwork and powerful punches.</p>
+        </td>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="bjj.jpg" alt="imagen de jiujitsu"width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>JIU-JITSU</h3>
+			<p>Master ground control, submissions and grappling techniques.</p>
+        </td>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="wrestling.jpg" alt="imagen de lucha olympica"width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>WRESTLING</h3>
+			<p>Build strength, balance and takedown skills.</p>
+        </td>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="karate.jpg" alt="imagen de karate"width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>KARATE</h3>
+			<p>Develop discipline, precision and traditional striking techniques.</p>
+        </td>
 
-</tr>
+    </tr>
+	
+	
+	    <tr>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="muay.jpg" alt="imagen de muay thai"width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>Muay Thai</h3>
+			<p>Master the art of eight limbs through powerful striking techniques.</p>
+        </td>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="kick.jpg" alt="imagen de kickboxing"width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>Kick-Boxing</h3>
+			<p>Combine punches and kicks while improving endurance and coordination.</p>
+        </td>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="judo.jpg" alt="imagen de judo"width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>Judo</h3>
+			<p> Learn throws, balance, control and effective grappling techniques.</p>
+        </td>
+        <td width="25%" align="center" bgcolor="black">
+            <img src="tae.jpg" alt="imagen de taekwondo"width="100%"
+                 height="200" style="object-fit: cover;">
+            <h3>Taekwondo</h3>
+			<p>Develop flexibility, speed and dynamic kicking techniques.</p>
+        </td>
 
+    </tr>
 
+	   
+	   
+	   
+	   </table> 
 
-<tr>
-<th> Additional Information</th>
+	
+	
+	
+	
+	
+	
+	
+	
+<h2 id="contact" style="color: white;
+                        font-size: 40px;
+                        font-family: Impact;
+                        text-align: center;">
+    CONTACT US
+</h2>
 
-</tr>
-<tr>
-<th> <textarea name="Aditional data" rows="5" cols="40"></textarea></th>
+<p style="color: #BFC4CE;
+          font-size: 18px;
+          text-align: center;">
+    Have questions? Get in touch with our team.
+    Your journey starts here!
+</p>
 
-</tr>
+<table width="85%" align="center" cellpadding="20">
+
+    <tr>
+       <td align="center">
+         <h3 style="color: #D71920; font-size: 25px;">
+                LOCATION
+          </h3>
+
+         <p style="color: white; font-size: 17px;">    Mayagüez Puerto Rico </p>
+        </td>
+
+        <td align="center">
+            <h3 style="color: #D71920; font-size: 25px;">  PHONE
+            </h3>
+
+            <p style="color: white; font-size: 17px;">
+                (787) 560-3912
+            </p>
+        </td>
+
+        <td align="center">
+            <h3 style="color: #D71920; font-size: 25px;">
+                EMAIL
+            </h3>
+
+            <p style="color: white; font-size: 17px;">
+              tiky95pr@hotmail.com
+            </p>
+        </td>
+    </tr>
 
 </table>
 
 
-<br>
-<br>
 
 
 
 
-
-<center>
-
-    <button type="reset" style="background: none; border: none; cursor: pointer;">
-        <img src="borrar.png" width="150" alt="Borrar formulario">
-    </button>
-
-    <button type="submit" style="background: none; border: none; cursor: pointer;">
-        <img src="enviar.png" width="150" alt="Enviar formulario">
-    </button>
-
-</center>
-
-</form>
-<audio id="successSound" src="success.mp3" preload="auto"></audio>
-<audio id="errorSound" src="error.mp3" preload="auto"></audio>
 </body>
 </html> 
 	
