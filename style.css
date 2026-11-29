@@ -99,19 +99,24 @@ html {
     scroll-behavior: smooth;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
+/* Adaptación para teléfonos y tabletas  ayudado por Ai y busquedas de Youtube ya que en telefonos el formulario tomaba la mitad de la pantalla*/
+
+/* Adaptación para teléfonos y tabletas */
 
 @media screen and (max-width: 1024px) {
 
     .formulario {
         width: 95%;
         padding: 10px;
-        margin: auto;
-        box-sizing: border-box;
     }
 
     .formulario table {
         width: 100%;
+        table-layout: fixed;
         border-spacing: 5px !important;
     }
 
@@ -119,7 +124,6 @@ html {
     .formulario select,
     .formulario textarea {
         width: 100%;
-        min-width: 0;
         box-sizing: border-box;
     }
 
@@ -128,20 +132,20 @@ html {
         padding: 5px;
     }
 
-    .formulario th {
-        font-size: 16px !important;
-    }
-
     .formulario img {
         max-width: 100%;
         height: auto;
     }
 
-    .formulario button {
-        width: 45%;
+    .formulario th {
+        overflow-wrap: break-word;
     }
 
-    header {
-        height: 150px !important;
+    .formulario th[style] {
+        font-size: 25px !important;
+    }
+
+    .formulario button {
+        width: 45%;
     }
 }
